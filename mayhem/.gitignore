@@ -1,0 +1,3 @@
+# Build outputs of mayhem/build.sh (objects, libraries, harness binaries): removed by `git clean -ffdX`.
+/build/
+/out/

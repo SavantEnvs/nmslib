@@ -1,0 +1,9 @@
+project: savantenvs/nmslib
+target: params
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_params
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/params/testsuite

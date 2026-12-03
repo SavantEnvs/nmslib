@@ -1,0 +1,9 @@
+project: savantenvs/nmslib
+target: sw-graph-load-index
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_sw_graph_load_index
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sw-graph-load-index/testsuite

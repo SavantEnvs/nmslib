@@ -1,0 +1,9 @@
+project: savantenvs/nmslib
+target: read-sparse-bin
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_read_sparse_bin
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/read-sparse-bin/testsuite

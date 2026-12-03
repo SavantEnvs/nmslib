@@ -1,0 +1,9 @@
+project: savantenvs/nmslib
+target: read-bin-data
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_read_bin_data
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/read-bin-data/testsuite

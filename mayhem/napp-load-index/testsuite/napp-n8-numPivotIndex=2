@@ -1,0 +1,16 @@
+MethodDesc:permutation (inverted index over neighboring pivots)
+numPivot:4
+numPivotIndex:2
+chunkIndexSize:65536
+indexQty:1
+pivotFile:
+disablePivotIndex:0
+hashTrickDim:0
+1 5 3 4
+1 5 3 4
+chunkId:0
+0 1 2
+4 5 6 7
+0 1 2 3
+3 4 5 6 7
+LineQty:16

@@ -1,0 +1,4 @@
+l2
+vptree
+bucketSize=2,chunkBucket=1
+alphaLeft=1.5,alphaRight=1.5

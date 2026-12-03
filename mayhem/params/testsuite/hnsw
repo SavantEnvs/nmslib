@@ -1,0 +1,4 @@
+l2
+hnsw
+M=4,efConstruction=10
+efSearch=5

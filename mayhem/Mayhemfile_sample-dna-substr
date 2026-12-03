@@ -1,0 +1,8 @@
+project: savantenvs/nmslib
+target: sample-dna-substr
+cmds:
+  - cmd: /mayhem/mayhem/out/sample_dna_substr -i @@ -a 1 --lenSTD 1 -o /dev/null -q 1
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sample-dna-substr/testsuite
